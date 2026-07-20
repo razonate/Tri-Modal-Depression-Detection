@@ -99,19 +99,19 @@ DAIC-WOZ (Distress Analysis Interview Corpus Wizard-of-Oz)
 
 | Metric                  | Value  |
 | ----------------------- | ------ |
-| Classification Accuracy | 77.78% |
+| Classification Accuracy | 80.78% |
 | Precision               | 0.833  |
 | Recall                  | 0.357  |
-| F1 Score                | 0.500  |
+| F1 Score                | 0.81  |
 | ROC-AUC                 | 0.650  |
-| Balanced Accuracy       | 0.662  |
+| Balanced Accuracy       | 0.792  |
 
 ### Gender-wise Performance
 
 | Group  | Accuracy |
 | ------ | -------- |
-| Female | 75.00%   |
-| Male   | 80.95%   |
+| Female | 76.00%   |
+| Male   | 83.95%   |
 
 ---
 
@@ -142,8 +142,8 @@ trimodal-depression-detection/
 
 ## Authors
 
-* Keshaav M
 * Robin Savio P
+* Keshaav M
 * Sarveswaran
 
 ---
